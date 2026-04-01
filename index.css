@@ -14,14 +14,15 @@
     --white: hsl(0, 0%, 100%);
 }
 
-/* - Weights: 200, 400, 600 */
 body {
     font-size: 15px;
 }
 
 main {
-    font-family: 'Poppins';
+    display: grid;
+    place-items: center;
     min-height: 100vh;
+    font-family: 'Poppins';
     color: var(--grey-500);
     padding: 60px 28px;
 }
@@ -35,6 +36,7 @@ main {
 .header {
     margin-bottom: 8vh;
     text-align: center;
+    max-width: 500px;
 }
 
 .header span {
@@ -50,9 +52,8 @@ main {
 }
 
 .card {
-    /* width: 20rem; */
     max-width: 100%;
-    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.2);
+    box-shadow: 2px 2px 24px 0px rgb(64 64 64 / 20%);
     padding: 28px;
     border-radius: 8px;
 }
@@ -78,8 +79,13 @@ main {
     margin-bottom: 8px;
 }
 
+.card p {
+    color: var(--grey-400);
+}
+
 .wrap-img {
-    text-align: right;
+    display: flex;
+    flex-direction: row-reverse;
     padding: 20px 0;
 }
 
@@ -89,6 +95,7 @@ main {
 
 .attribution a { 
     color: hsl(228, 45%, 44%); 
+    text-decoration: none;
 }
 
 @media (min-width: 768px) {
@@ -96,12 +103,11 @@ main {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
         justify-items: center;
-        width: 80vw;
+        max-width: 1110px;
         margin: auto;
     }
     
     .header {
-        width: 40%;
         margin-left: auto;
         margin-right: auto;
     }
